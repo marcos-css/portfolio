@@ -9,6 +9,9 @@ import logo_html from "../img/logo-html.png";
 import logo_css from "../img/logo-css.png";
 import logo_js from "../img/logo-javascript.png";
 import logo_python from "../img/logo-python.png";
+import logo_csharp from "../img/logo-csharp.png";
+import logo_sqlserver from "../img/logo-sqlserver.png";
+import logo_sqlite from "../img/logo-sqlite.webp";
 
 export const SocialLinks = {
   cv: "https://docs.google.com/document/d/1nSDyjeCbxfsJpmYWHnQBuK9iG3eoPh8Qf0hR3S0eQ9I/export?format=pdf", // Reemplaza este '#' con tu enlace de Google Drive
@@ -18,6 +21,18 @@ export const SocialLinks = {
 };
 
 export const DataPortfolio = [
+  {
+    title: "inVenta - IMS",
+    date: "June 2026 - Present",
+    status: "In Development",
+    logo: logo_csharp,
+    logos: [logo_csharp, logo_react, logo_sqlserver, logo_sqlite],
+    description:
+      "Currently architecting a full-stack, offline-first inventory management system (IMS). The mobile client leverages React Native, Expo, and SQLite for local persistence. The backend features a scalable REST API built with C#, .NET 10, Entity Framework, and SQL Server, implementing seamless local-to-cloud data synchronization.",
+    links: {
+      github: "https://github.com/marcos-css/inVenta-IMS",
+    },
+  },
   {
     title: "Spendix",
     date: "February 2026 - Present",
