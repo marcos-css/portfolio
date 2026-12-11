@@ -75,9 +75,7 @@ const Contact = () => {
               {generateLetters("Contact", false)}
             </h1>
             <p className="lead text-white text-lg mb-4">
-              I'm currently looking for internship opportunities or exciting
-              software engineering roles. If you have a project in mind, please
-              send me a message using the form.
+              I'm open to full-time software engineering roles and interesting projects. Whether you have a role to discuss, an idea in mind, or just want to connect, send a message below and I'll get back to you soon.
             </p>
             <div className="flex items-center gap-3 mb-4 social-link">
               <AiFillFilePdf color="#fff" size="2rem" />

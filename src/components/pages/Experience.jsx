@@ -16,7 +16,11 @@ const Experience = () => {
           className="flex flex-col justify-center items-center p-8 md:p-4 relative "
           key={index}>
             <div class="container container-projects p-3 flex flex-col items-start gap-3">
-            <img src={experience.logo} className="h-[100px]" alt={experience.title} />
+            <img
+              src={experience.logo}
+              className="w-auto h-auto max-h-[100px] max-w-full object-contain"
+              alt={experience.title}
+            />
           <h3 class="text-white font-bold text-4xl md:text-6xl project-title">{generateLetters(experience.title)}</h3>
             <span className="text-gray-400 text-sm md:text-base font-medium uppercase tracking-widest">{experience.date}</span>
           <p className="text-white text-xl">{experience.description}</p>
