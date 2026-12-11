@@ -19,12 +19,8 @@ const CustomButton = ({
         className={`custom-button ${typeClass} ${disabledClass} ${customClass}`}
         disabled={disabled}
       >
-        <span>{text}</span>
-        <div className="hover-bg"></div>
-        <div className="border-top"></div>
-        <div className="border-bottom"></div>
-        <div className="border-left"></div>
-        <div className="border-right"></div>
+        {text}
+    
       </button>
     );
 
@@ -40,12 +36,7 @@ const CustomButton = ({
         href={href}
         className={`custom-button ${disabledClass} ${customClass}`}
       >
-        <span>{text}</span>
-        <div className="hover-bg"></div>
-        <div className="border-top"></div>
-        <div className="border-bottom"></div>
-        <div className="border-left"></div>
-        <div className="border-right"></div>
+        {text}
       </a>
     );
   }

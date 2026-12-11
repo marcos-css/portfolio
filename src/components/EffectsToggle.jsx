@@ -23,7 +23,7 @@ const EffectsToggle = () => {
   return (
     <button
       onClick={() => setEffectsEnabled(!effectsEnabled)}
-      className={`fixed bottom-4 left-4 z-[100] flex items-center justify-center gap-2 p-3 md:px-3 md:py-2 rounded-full border transition-all duration-300 ${
+      className={`fixed bottom-4 left-4 z-[100] flex items-center justify-center gap-2 p-3 md:px-3 md:py-2 cursor-pointer border transition-all duration-300 ${
         effectsEnabled
           ? "bg-[#08fdd8]/10 border-[#08fdd8]/50 text-[#08fdd8] hover:bg-[#08fdd8]/20"
           : "bg-gray-800/80 border-gray-600 text-gray-400 hover:bg-gray-700/80"

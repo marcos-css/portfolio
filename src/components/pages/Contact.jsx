@@ -6,7 +6,6 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { AppContext } from "../../context/Context";
 import CustomButton from "../CustomButton";
-import Menu from "../Menu";
 import {
   AiFillGithub,
   AiFillLinkedin,
@@ -68,7 +67,6 @@ const Contact = () => {
 
   return (
     <>
-      <Menu />
       <ToastContainer />
       <div className="min-h-screen grid grid-cols-1 lg:grid-cols-2">
         <div className="h-dvh p-8 lg:p-16 flex flex-col justify-center items-center lg:items-start aside-contact relative">

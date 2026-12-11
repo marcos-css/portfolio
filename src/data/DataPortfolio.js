@@ -12,13 +12,23 @@ import logo_python from "../img/logo-python.png";
 import logo_csharp from "../img/logo-csharp.png";
 import logo_sqlserver from "../img/logo-sqlserver.png";
 import logo_sqlite from "../img/logo-sqlite.webp";
+import logo_bosch from "../img/logo-bosch.png";
+import isotipo_bosch from "../img/isotipo-bosch.jpg";
 
 export const SocialLinks = {
-  cv: "https://docs.google.com/document/d/1nSDyjeCbxfsJpmYWHnQBuK9iG3eoPh8Qf0hR3S0eQ9I/export?format=pdf", // Reemplaza este '#' con tu enlace de Google Drive
+  cv: "https://docs.google.com/document/d/1nSDyjeCbxfsJpmYWHnQBuK9iG3eoPh8Qf0hR3S0eQ9I/export?format=pdf", 
   github: "https://github.com/marcos-css",
   linkedin: "https://www.linkedin.com/in/marcos-casas/",
   email: "marcos.csca@gmail.com",
 };
+
+export const JobStatus = {
+  employed: true,
+  company: "Robert Bosch",
+  role: "Web Developer Intern",
+  logo: isotipo_bosch
+}
+
 
 export const DataPortfolio = [
   {
@@ -73,3 +83,16 @@ export const DataPortfolio = [
     },
   },
 ];
+
+export const DataExperience = [
+  {
+    title: "Web Developer Intern",
+    company: "Robert Bosch",
+    date: "July 2026 - Present",
+    logo: logo_bosch,
+    isotipo: isotipo_bosch,
+    description:
+      "Developing and maintaining full-stack web and Windows desktop applications (ASP.NET MVC, C#/WPF, Oracle) to optimize shop-floor operations and internal workflows. Focused on clean code, performance refactoring, and building responsive interfaces that streamline daily plant operations and internal reporting.",
+      chips: ["C#", "ASP.NET MVC", "WPF", "Oracle", "SQL Server", "HTML", "CSS", "JavaScript"],
+  }
+]

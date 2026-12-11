@@ -120,7 +120,7 @@ section {
     display: inline-block;
 }
 
-.animateCardWork {
+/* .animateCardWork {
     animation: cardFloat 2s infinite;
 }
 
@@ -164,7 +164,6 @@ section {
     color: white;
 }
 
-/* Inner glow background */
 .cardWork-face::before {
     content: "";
     position: absolute;
@@ -192,7 +191,6 @@ section {
     );
 }
 
-/* Glowing border edge */
 .cardWork-face::after {
     content: "";
     position: absolute;
@@ -225,9 +223,9 @@ section {
         rgba(8, 253, 216, 0.8),
         transparent 40%
     );
-}
+} */
 
-.cardWork-front {
+/* .cardWork-front {
     display: flex;
     flex-direction: column;
     z-index: 10;
@@ -267,9 +265,9 @@ section {
             box-shadow: -5px 5px 5px rgba(0, 0, 0, 0.28);
         }
     }
-}
+} */
 
-.cardWork-back {
+/* .cardWork-back {
     transform: rotateY(180deg);
     padding: 0.8rem 0.8rem;
     display: flex;
@@ -300,7 +298,7 @@ section {
             transform: scaleX(1);
         }
     }
-}
+} */
 
 form .customInput {
     background-color: #1a1a1a;
@@ -567,9 +565,9 @@ form button {
 /* CustomButton CSS */
 .custom-button {
     width: 250px;
-    padding: 20px 60px;
+    padding: 20px 20px;
     border: none;
-    font-size: 18px;
+    font-size: 16px;
     position: relative;
     overflow: hidden;
     display: flex;
@@ -578,7 +576,10 @@ form button {
     text-decoration: none !important;
     cursor: pointer;
     transition: all 0.5s ease-in-out;
-    background-color: #000;
+    background-color: #08fdd8;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
 
     @media (max-width: 768px) {
         width: 100%;
@@ -588,7 +589,13 @@ form button {
         pointer-events: none;
     }
 
-    & span {
+    &:hover {
+       
+        animation: jello 1.5s ;
+       
+    }
+
+    /* & span {
         position: relative;
         transition: 500ms;
         font-size: 16px;
@@ -601,9 +608,9 @@ form button {
         @media (max-width: 768px) {
             color: #000;
         }
-    }
+    } */
 
-    & .hover-bg {
+    /* & .hover-bg {
         content: "";
         position: absolute;
         width: 0%;
@@ -670,33 +677,27 @@ form button {
         height: 15px;
         bottom: 0;
         right: 0;
-    }
+    } */
 
     &.secondary {
-        background-color: #08fdd8;
+        background-color: #1a1a1a;
+        border: 2px solid #08fdd8;
+            color: #08fdd8;
 
-        & span {
-            color: #000;
 
-            @media (max-width: 768px) {
-                color: #08fdd8;
-            }
-        }
 
-        & .hover-bg {
+        /* & .hover-bg {
             display: none !important;
-        }
+        } */
 
-        @media (max-width: 768px) {
-            background-color: #000;
-        }
+       
     }
 
     &.disabled {
         opacity: 0.5;
         cursor: not-allowed;
 
-        & span {
+        /* & span {
             color: rgba(255, 255, 255, 0.5) !important;
         }
         & .border-top,
@@ -708,10 +709,10 @@ form button {
 
         & .hover-bg {
             display: none !important;
-        }
+        } */
     }
 
-    @media (max-width: 768px) {
+    /* @media (max-width: 768px) {
         & .border-top,
         & .border-bottom {
             width: 100%;
@@ -721,9 +722,9 @@ form button {
         & .border-right {
             height: 100%;
         }
-    }
+    } */
 
-    @media (hover: hover) {
+    /* @media (hover: hover) {
         &:hover {
             color: #000;
 
@@ -750,7 +751,7 @@ form button {
                 height: 100%;
             }
         }
-    }
+    } */
 }
 
 .custom-link {
@@ -910,6 +911,10 @@ form button {
         display: none;
         visibility: hidden;
 
+        appearance: none;
+        display: none;
+        visibility: hidden;
+
         &:checked ~ .top {
             transform: rotate(45deg);
             transform-origin: top left;
@@ -1043,6 +1048,6 @@ form button {
     }
 
     @media (max-width: 768px) {
-        width: 80%;
+        max-width: 320px;
     }
 }

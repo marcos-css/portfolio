@@ -7,7 +7,6 @@ import "@splidejs/react-splide/css/sea-green";
 import ScrollReveal from "scrollreveal";
 import ScrollbarPortfolio from "../ScrollbarPortfolio";
 import { useEffect } from "react";
-import Menu from "../Menu";
 import ScrollIndicator from "../ScrollIndicator";
 import { GlitterFinal as GlitterEffect } from "../animated-hero-with-web-gl-glitter";
 
@@ -57,7 +56,6 @@ const Portfolio = () => {
     <>
       <GlitterEffect speed={0.75} intensity={5.0} />
       <ScrollbarPortfolio />
-      <Menu />
       {DataPortfolio.map((obj, index) => (
         <section
           id={obj.title}
